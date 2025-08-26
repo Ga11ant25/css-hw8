@@ -1,0 +1,33 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+.title {
+    background-color: #311313;
+    color: white;
+    text-align: center;
+    width: 636px;
+    margin: 22px auto;
+    font-size: 64px;
+    font-weight: 700;
+}
+.box {
+    margin: 55px auto;
+    width: 1000px;
+    background-color: black;
+    border: 10px solid #FF0606;
+    padding: 45px 52px;
+}
+.card {
+    background-color: #1FE8B7;
+    padding: 54px 39px;
+}
+.text {
+    text-align-last: justify;
+    font-size: 24px;
+    font-weight: 700;
+}
+span {
+    text-align-last: left;
+    font-size: 24px;
+    font-weight: 700;
+}
